@@ -23,5 +23,5 @@ spec:
     - starship-default
   wezterm:
     fontSize: 14
-    colorScheme: "Catppuccin Mocha"
-    fontFamily: "JetBrainsMono Nerd Font"
+    colorScheme: "Tokyo Night"
+    fontFamily: "Cascadia Code PL"
