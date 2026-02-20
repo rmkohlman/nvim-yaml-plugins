@@ -1,0 +1,78 @@
+# Robert Kohlman's Personal Neovim Package
+# Apply with: dvm apply -f github:rmkohlman/nvim-yaml-plugins/packages/rmkohlman-nvim.yaml
+# Set as default: dvm use nvim package rmkohlman
+---
+apiVersion: devopsmaestro.io/v1
+kind: NvimPackage
+metadata:
+  name: rmkohlman
+  description: "Robert's full-stack development Neovim configuration"
+  category: personal
+  tags:
+    - personal
+    - full-stack
+    - go
+    - typescript
+    - lua
+spec:
+  plugins:
+    # Core UI
+    - alpha
+    - bufferline
+    - lualine
+    - nvim-tree
+    - which-key
+    - dressing
+    - indent-blankline
+
+    # Editor Enhancement
+    - autopairs
+    - comment
+    - surround
+    - substitute
+    - vim-maximizer
+    - todo-comments
+    - harpoon
+
+    # Git
+    - gitsigns
+    - lazygit
+
+    # LSP & Completion
+    - lspconfig
+    - mason
+    - nvim-cmp
+
+    # AI/Copilot
+    - copilot
+    - copilot-cmp
+    - copilot-chat
+
+    # Treesitter
+    - treesitter
+    - treesitter-textobjects
+
+    # Search & Navigation
+    - telescope
+    - trouble
+
+    # Formatting & Linting
+    - formatting
+    - linting
+
+    # Database
+    - dadbod
+    - dadbod-ui
+    - dadbod-completion
+    - dbee
+
+    # Session Management
+    - auto-session
+
+    # Terminal
+    - toggleterm
+
+    # Markdown & Documentation
+    - markdown-preview
+    - render-markdown
+    - obsidian

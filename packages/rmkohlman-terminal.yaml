@@ -1,0 +1,27 @@
+# Robert Kohlman's Personal Terminal Package
+# Apply with: dvm apply -f github:rmkohlman/nvim-yaml-plugins/packages/rmkohlman-terminal.yaml
+# Set as default: dvm use terminal package rmkohlman
+---
+apiVersion: devopsmaestro.io/v1
+kind: TerminalPackage
+metadata:
+  name: rmkohlman
+  description: "Robert's personal terminal configuration"
+  category: personal
+  tags:
+    - personal
+    - zsh
+    - starship
+    - wezterm
+spec:
+  plugins:
+    - zsh-autosuggestions
+    - zsh-syntax-highlighting
+    - zsh-completions
+    - fzf
+  prompts:
+    - starship-default
+  wezterm:
+    fontSize: 14
+    colorScheme: "Catppuccin Mocha"
+    fontFamily: "JetBrainsMono Nerd Font"
